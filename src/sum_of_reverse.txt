@@ -1,0 +1,20 @@
+public class Main {
+    public static void main(String[] args) {
+
+        int numA = 0;
+        for (int i = a.length - 1; i >= 0; i--) {
+            numA = numA * 10 + a[i];
+        }
+
+        int numB = 0;
+        for (int i = b.length - 1; i >= 0; i--) {
+            numB = numB * 10 + b[i];
+        }
+
+        System.out.println("Reversed number A: " + numA);
+        System.out.println("Reversed number B: " + numB);
+
+        int sum = numA + numB;
+        System.out.println("Sum: " + sum);
+    }
+}
